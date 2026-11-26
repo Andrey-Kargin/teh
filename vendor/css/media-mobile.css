@@ -5249,8 +5249,16 @@
   }
 
   .personal-estimate-box-paid-btn:hover {
-    background: #A0151F;
-  }
+  background: #A0151F;
+}
+
+.personal-estimate-box-paid-btn-dark {
+  background: rgba(51, 51, 51, 1)
+}
+
+.personal-estimate-box-paid-btn-dark:hover {
+  background: #0E0E0E;
+}
 
   .personal-orders-info-estimate {
     gap: 4.44vw;

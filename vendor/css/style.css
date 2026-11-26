@@ -2169,7 +2169,7 @@ ul .main-cards-link::after {
   right: calc((100vw - 83.33vw) / -2);
   z-index: 1;
   width: 66.52vw;
-  height: 27.7vw;
+  height: 150%;
   z-index: -1;
 }
 
@@ -2179,7 +2179,7 @@ ul .main-cards-link::after {
   top: 0;
   left: 0;
   width: 66.52vw;
-  height: 27.77vw;
+  height: 100%;
   background: linear-gradient(89.74deg, #333333 8.86%, rgba(72, 72, 72, 0.673077) 48.11%, rgba(51, 51, 51, 0) 99.8%);
   z-index: 1;
 }
@@ -5365,6 +5365,13 @@ ul .main-cards-link::after {
   background: #A0151F;
 }
 
+.personal-estimate-box-paid-btn-dark {
+  background: rgba(51, 51, 51, 1)
+}
+
+.personal-estimate-box-paid-btn-dark:hover {
+  background: #0E0E0E;
+}
 .personal-orders-info-estimate {
   gap: 1.11vw;
 }
@@ -10830,13 +10837,13 @@ input:checked + .slider:before {
 }
 
 .offers-popular-box .products-price {
-  max-width: 8.75vw;
+  max-width: 10.75vw;
 }
 
 .offers-popular-price {
   display: flex;
   width: 100%;
-  justify-content: space-between;
+  gap: 0.1vw;
   align-items: center;
 }
 

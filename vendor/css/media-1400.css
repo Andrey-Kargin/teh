@@ -2079,7 +2079,7 @@ ul .main-cards-link::after {
     right: calc((100vw - 1440px) / -2);
     z-index: 1;
     width: 958px;
-    height: 399px;
+    height: 150%;
     z-index: -1;
   }
 
@@ -5230,6 +5230,14 @@ ul .main-cards-link::after {
 
 .personal-estimate-box-paid-btn:hover {
   background: #A0151F;
+}
+
+.personal-estimate-box-paid-btn-dark {
+  background: rgba(51, 51, 51, 1)
+}
+
+.personal-estimate-box-paid-btn-dark:hover {
+  background: #0E0E0E;
 }
 
 .personal-orders-info-estimate {
@@ -10406,6 +10414,7 @@ input:checked + .slider:before {
     display: flex;
     flex-direction: column;
     gap: 8px;
+    justify-content: center;
 }
 
 .offers-gift-steps-num {
@@ -10591,13 +10600,13 @@ input:checked + .slider:before {
 }
 
 .offers-popular-box .products-price {
-  max-width: 126px;
+  max-width: 150px;
 }
 
 .offers-popular-price {
   display: flex;
   width: 100%;
-  justify-content: space-between;
+  gap: 10px;
   align-items: center;
 }
 
