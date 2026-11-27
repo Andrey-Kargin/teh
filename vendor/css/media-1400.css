@@ -477,7 +477,7 @@ html {
   overflow: hidden;
   display: flex;
   box-sizing: border-box;
-  padding: 20px 152px 0 32px;
+  padding: 20px 132px 0 32px;
   position: relative;
   cursor: pointer;
 }
@@ -894,6 +894,9 @@ ul .main-cards-link::after {
   justify-content: center;
   border-radius: 4px;
   background: #F1F1F1;
+  cursor: pointer;
+  position: relative;
+  z-index: 3;
 }
 
 .products-settings-box svg {
@@ -1031,6 +1034,12 @@ ul .main-cards-link::after {
 
 .buy-btn:hover {
   background: #A0151F;
+}
+
+.buy-btn.buy-btn_in-cart,
+.buy-btn.buy-btn_in-cart:hover {
+  background: #333333;
+  color: #fff;
 }
 
 .products-quantity {
@@ -7304,6 +7313,7 @@ input:checked + .slider:before {
 
 .catalog-categories {
   display: flex;
+  align-items: stretch;
   gap: 8px; /* 0.55vw * 14.4 = 7.92 -> 8px */
 }
 
@@ -7314,7 +7324,8 @@ input:checked + .slider:before {
   box-sizing: border-box;
   border-radius: 10px; /* 0.69vw * 14.4 = 9.93 -> 10px */
   width: 164px; /* 11.38vw * 14.4 = 163.87 -> 164px */
-  height: 160px; /* 11.11vw * 14.4 = 159.98 -> 160px */
+  height: auto;
+  min-height: 160px; /* 11.11vw * 14.4 = 159.98 -> 160px */
   background: #F1F1F1;
   padding: 12px 10px; /* 0.83vw * 14.4 = 11.95 -> 12px, 0.69vw * 14.4 = 9.93 -> 10px */
   cursor: pointer;
@@ -7323,10 +7334,11 @@ input:checked + .slider:before {
 .catalog-category-link .subdesc {
   color: #333333;
   text-align: center;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
+  display: block;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  overflow: visible;
+  line-height: 140%;
 }
 
 .catalog-category-link:hover .subdesc {
@@ -10564,6 +10576,7 @@ input:checked + .slider:before {
 .offers-popular-container .swiper-wrapper {
   width: 100%;
   display: flex;
+  align-items: stretch;
 }
 
 .offers-popular-box {
@@ -10572,7 +10585,8 @@ input:checked + .slider:before {
   box-sizing: border-box;
   border-radius: 10px;
   width: 352px;
-  height: 180px;
+  height: auto !important;
+  min-height: 180px;
   overflow: hidden;
   padding: 16px 20px;
   background: #F1F1F1;
@@ -10601,6 +10615,11 @@ input:checked + .slider:before {
 
 .offers-popular-box .products-price {
   max-width: 150px;
+  display: block;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  overflow: visible;
+  line-height: 140%;
 }
 
 .offers-popular-price {
@@ -13412,6 +13431,7 @@ input:checked + .slider:before {
 .product-main-img {
   width: 100%;
   height: 280px;
+  cursor: pointer;
 }
 
 .product-main-img img {
@@ -16237,6 +16257,82 @@ input:checked + .slider:before {
   width: 16px;
   height: 16px;
   cursor: pointer;
+}
+
+#popup-product-gallery.popup_details {
+  padding: 0;
+}
+
+#popup-product-gallery .popup_details-close {
+  top: 20px;
+  right: 20px;
+  z-index: 6;
+}
+
+#popup-product-gallery .popup-product-gallery-slider {
+  width: 1008px;
+  max-width: 70vw;
+  max-height: 80vh;
+  overflow: hidden;
+}
+
+#popup-product-gallery .swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+}
+
+#popup-product-gallery .swiper-slide img {
+  display: block;
+  max-width: 70vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+#popup-product-gallery .swiper-button-next-unique-gallery,
+#popup-product-gallery .swiper-button-prev-unique-gallery {
+  display: block;
+  position: absolute;
+  top: 50%;
+  margin: 0;
+  transform: translateY(-50%);
+  color: transparent;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 24px;
+  width: 24px;
+  z-index: 6;
+  cursor: pointer;
+}
+
+#popup-product-gallery .swiper-button-next-unique-gallery {
+  right: 32px !important;
+  left: auto !important;
+  background-image: url(../../img/arrow-next-promo-list.svg);
+}
+
+#popup-product-gallery .swiper-button-prev-unique-gallery {
+  left: 32px !important;
+  right: auto !important;
+  background-image: url(../../img/arrow-prev-promo-list.svg);
+}
+
+#popup-product-gallery .swiper-button-next-unique-gallery:hover {
+  background-image: url(../../img/arrow-next-promo-list-hover.svg);
+}
+
+#popup-product-gallery .swiper-button-prev-unique-gallery:hover {
+  transform: translateY(-50%) rotate(180deg);
+  background-image: url(../../img/arrow-next-promo-list-hover.svg);
+}
+
+#popup-product-gallery .swiper-button-next-unique-gallery::after,
+#popup-product-gallery .swiper-button-prev-unique-gallery::after {
+  content: none;
 }
 
 }

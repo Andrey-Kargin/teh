@@ -421,7 +421,7 @@
 
           <div class="product-main-container product-main-container_opened" id="main">
             <div class="product-main-img-box">
-              <div class="product-main-img">
+              <div class="product-main-img" role="button" tabindex="0">
                 <img src="../img/products/product9.png" alt="img" />
               </div>
               <div class="product-main-img-row">
@@ -1418,6 +1418,21 @@
       </div>
     </div>
   </div>
+
+  <div class="popup_details popup-product-gallery" id="popup-product-gallery">
+    <div class="popup_details-close"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <path d="M15.8346 4.16602L4.16797 15.8327M4.16798 4.16602L15.8347 15.8327" stroke="#333333"
+          stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <div class="swiper-button-prev-unique-gallery"></div>
+    <div class="swiper popup-product-gallery-slider">
+      <div class="swiper-wrapper"></div>
+    </div>
+    <div class="swiper-button-next-unique-gallery"></div>
+  </div>
+
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script>
@@ -1774,6 +1789,64 @@
         }
       }
     });
+  </script>
+
+  <script>
+    (function () {
+      const mainImg = document.querySelector('.product-main-img');
+      const popup = document.getElementById('popup-product-gallery');
+      if (!mainImg || !popup) return;
+
+      const wrapper = popup.querySelector('.swiper-wrapper');
+      const galleryImgs = document.querySelectorAll('.product-main-img img, .product-main-img-small img');
+      galleryImgs.forEach((img) => {
+        const slide = document.createElement('div');
+        slide.className = 'swiper-slide';
+        const slideImg = document.createElement('img');
+        slideImg.src = img.currentSrc || img.src;
+        slideImg.alt = img.alt || '';
+        slide.appendChild(slideImg);
+        wrapper.appendChild(slide);
+      });
+
+      let gallerySwiper = null;
+
+      function getGallerySwiper() {
+        if (!gallerySwiper) {
+          gallerySwiper = new Swiper('.popup-product-gallery-slider', {
+            slidesPerView: 1,
+            rewind: true,
+            observer: true,
+            observeParents: true,
+            navigation: {
+              nextEl: '.swiper-button-next-unique-gallery',
+              prevEl: '.swiper-button-prev-unique-gallery',
+            },
+          });
+        } else {
+          gallerySwiper.update();
+        }
+        return gallerySwiper;
+      }
+
+      function openGallery(index) {
+        openPopup('popup-product-gallery');
+        const swiper = getGallerySwiper();
+        swiper.slideTo(index || 0, 0);
+      }
+
+      mainImg.addEventListener('click', () => openGallery(0));
+      mainImg.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openGallery(0);
+        }
+      });
+
+      document.querySelectorAll('.product-main-img-small').forEach((thumb, i) => {
+        thumb.addEventListener('click', () => openGallery(i + 1));
+      });
+    })();
   </script>
 
   <script>
