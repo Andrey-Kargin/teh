@@ -364,12 +364,14 @@
                 <div class="popup-calculator-counter-center">
                   <span class="popup-calculator-counter-title">Двери</span>
                   <span class="popup-calculator-counter-value" contenteditable="true" inputmode="numeric">0 шт</span>
-                  <svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path
-                      d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
-                      stroke="#AAAAAA" stroke-linecap="round" />
-                  </svg>
+                  <div class="count-info">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
+                        stroke="#80878F" stroke-linecap="round" />
+                    </svg>
+                    <span class="tooltiptext">Используются усредненные размеры для окон и дверей»:<br>Площадь двери = 1,89 м2<br>Площадь окна = 2,25 м2</span>
+                  </div>
                 </div>
                 <button class="popup-calculator-counter-btn" type="button" data-action="plus" aria-label="Плюс">+</button>
               </div>
@@ -379,12 +381,14 @@
                 <div class="popup-calculator-counter-center">
                   <span class="popup-calculator-counter-title">Окна</span>
                   <span class="popup-calculator-counter-value" contenteditable="true" inputmode="numeric">0 шт</span>
-                  <svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path
-                      d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
-                      stroke="#AAAAAA" stroke-linecap="round" />
-                  </svg>
+                  <div class="count-info-window">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
+                        stroke="#80878F" stroke-linecap="round" />
+                    </svg>
+                    <span class="tooltiptext">Используются усредненные размеры для окон и дверей»:<br>Площадь двери = 1,89 м2<br>Площадь окна = 2,25 м2</span>
+                  </div>
                 </div>
                 <button class="popup-calculator-counter-btn" type="button" data-action="plus" aria-label="Плюс">+</button>
               </div>
@@ -418,32 +422,38 @@
             <label class="popup-calculator-absorbency-item">
               <input type="checkbox" data-vp="1" checked />
               <span class="popup-calculator-absorbency-text">Слабая</span>
-              <svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none"
-                xmlns="http://www.w3.org/2000/svg">
-                <circle cx="8" cy="8" r="6.25" stroke="#333333" stroke-opacity="0.4" stroke-width="1.5" />
-                <path d="M8 7.25V11M8 5.25V5.33333" stroke="#333333" stroke-opacity="0.4" stroke-width="1.5"
-                  stroke-linecap="round" />
-              </svg>
+              <div class="count-info-fill">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
+                    stroke="#80878F" stroke-linecap="round" />
+                </svg>
+                <span class="tooltiptext">Сильно впитываемые поверхности (бетон, гипсокартон, штукатурка, мягкие сорта дерева, цементные плиты и блоки) необходимо грунтовать —это снизит расход краски,  выровняет впитывающую способностьи сохранит однородность окрашенной поверхности.</span>
+              </div>
             </label>
             <label class="popup-calculator-absorbency-item">
               <input type="checkbox" data-vp="1.2" />
               <span class="popup-calculator-absorbency-text">Средняя</span>
-              <svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none"
-                xmlns="http://www.w3.org/2000/svg">
-                <circle cx="8" cy="8" r="6.25" stroke="#333333" stroke-opacity="0.4" stroke-width="1.5" />
-                <path d="M8 7.25V11M8 5.25V5.33333" stroke="#333333" stroke-opacity="0.4" stroke-width="1.5"
-                  stroke-linecap="round" />
-              </svg>
+              <div class="count-info-fill">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
+                    stroke="#80878F" stroke-linecap="round" />
+                </svg>
+                <span class="tooltiptext">Сильно впитываемые поверхности (бетон, гипсокартон, штукатурка, мягкие сорта дерева, цементные плиты и блоки) необходимо грунтовать —это снизит расход краски,  выровняет впитывающую способностьи сохранит однородность окрашенной поверхности.</span>
+              </div>
             </label>
             <label class="popup-calculator-absorbency-item">
               <input type="checkbox" data-vp="1.4" />
               <span class="popup-calculator-absorbency-text">Сильная</span>
-              <svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none"
-                xmlns="http://www.w3.org/2000/svg">
-                <circle cx="8" cy="8" r="6.25" stroke="#333333" stroke-opacity="0.4" stroke-width="1.5" />
-                <path d="M8 7.25V11M8 5.25V5.33333" stroke="#333333" stroke-opacity="0.4" stroke-width="1.5"
-                  stroke-linecap="round" />
-              </svg>
+              <div class="count-info-fill">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z"
+                    stroke="#80878F" stroke-linecap="round" />
+                </svg>
+                <span class="tooltiptext">Сильно впитываемые поверхности (бетон, гипсокартон, штукатурка, мягкие сорта дерева, цементные плиты и блоки) необходимо грунтовать —это снизит расход краски,  выровняет впитывающую способностьи сохранит однородность окрашенной поверхности.</span>
+              </div>
             </label>
           </div>
 
@@ -868,7 +878,10 @@
       const layersBox = popup.querySelector('.popup-calculator-layers');
       const absorbencyBox = popup.querySelector('.popup-calculator-absorbency');
 
-      const HELP_SVG = `<svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z" stroke="#AAAAAA" stroke-linecap="round"/></svg>`;
+      const HELP_ICON = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 11.3267V11.3334M8 9.33333C8 8 10 8 10 6.60606C10 5.53496 9.12225 4.66667 8 4.66667C7.05317 4.66667 6.22557 5.28474 6 6.12121M14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2C11.3137 2 14 4.68629 14 8Z" stroke="#80878F" stroke-linecap="round"/></svg>`;
+      const TOOLTIP_SIZE = `Используются усредненные размеры для окон и дверей»:<br>Площадь двери = 1,89 м2<br>Площадь окна = 2,25 м2`;
+      const HELP_DOORS = `<div class="count-info">${HELP_ICON}<span class="tooltiptext">${TOOLTIP_SIZE}</span></div>`;
+      const HELP_WINDOWS = `<div class="count-info-window">${HELP_ICON}<span class="tooltiptext">${TOOLTIP_SIZE}</span></div>`;
 
       const LINK_SVG = `<svg class="popup-calculator-help" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="6.25" stroke="#BC1622" stroke-width="1.5"/><path d="M8 7.25V11M8 5.25V5.33333" stroke="#BC1622" stroke-width="1.5" stroke-linecap="round"/></svg>`;
 
@@ -1002,7 +1015,7 @@
               <div class="popup-calculator-counter-center">
                 <span class="popup-calculator-counter-title">Двери</span>
                 <span class="popup-calculator-counter-value" contenteditable="true" inputmode="numeric">0 шт</span>
-                ${HELP_SVG}
+                ${HELP_DOORS}
               </div>
               <button class="popup-calculator-counter-btn" type="button" data-action="plus" aria-label="Плюс">+</button>
             </div>
@@ -1011,7 +1024,7 @@
               <div class="popup-calculator-counter-center">
                 <span class="popup-calculator-counter-title">Окна</span>
                 <span class="popup-calculator-counter-value" contenteditable="true" inputmode="numeric">0 шт</span>
-                ${HELP_SVG}
+                ${HELP_WINDOWS}
               </div>
               <button class="popup-calculator-counter-btn" type="button" data-action="plus" aria-label="Плюс">+</button>
             </div>
@@ -1030,6 +1043,12 @@
       }
 
       body.addEventListener('click', (e) => {
+        if (e.target.closest('.count-info, .count-info-window, .count-info-fill')) {
+          e.preventDefault();
+          e.stopPropagation();
+          return;
+        }
+
         const absorbencyItem = e.target.closest('.popup-calculator-absorbency-item');
         if (absorbencyItem && absorbencyBox?.contains(absorbencyItem)) {
           e.preventDefault();

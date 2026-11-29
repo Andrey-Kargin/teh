@@ -20414,7 +20414,7 @@ input:checked + .slider:before {
     max-width: 46.88vw;
     max-height: calc(100vh - 5.21vw);
     gap: 0;
-    overflow-y: auto;
+    overflow: visible;
     padding: 2.6vw;
     box-sizing: border-box;
     border-radius: 1.3vw;
@@ -20924,6 +20924,121 @@ input:checked + .slider:before {
   .popup_calculator .popup-calculator-counter-center .popup-calculator-help {
     top: -0.52vw;
     right: -0.52vw;
+  }
+
+  .popup_calculator .count-info,
+  .popup_calculator .count-info-window {
+    position: absolute;
+    top: -0.52vw;
+    right: -0.52vw;
+    width: 2.08vw;
+    height: 2.08vw;
+    z-index: 20;
+    cursor: pointer;
+  }
+
+  .popup_calculator .count-info svg,
+  .popup_calculator .count-info-window svg,
+  .popup_calculator .count-info-fill svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .popup_calculator .count-info .tooltiptext,
+  .popup_calculator .count-info-window .tooltiptext {
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 30.46vw;
+    background-color: #FFFFFF;
+    color: #54616C;
+    padding: 1.56vw;
+    box-sizing: border-box;
+    border-radius: 0.52vw;
+    position: absolute;
+    top: -12.23vw;
+    right: auto;
+    left: -14.2vw;
+    z-index: 99999;
+    box-shadow: 0px 0px 1.95vw 0px #0000001F;
+    font-weight: 450;
+    font-size: 1.56vw;
+    line-height: 2.08vw;
+    margin: 0;
+  }
+
+  .popup_calculator .count-info .tooltiptext::after,
+  .popup_calculator .count-info-window .tooltiptext::after {
+    content: " ";
+    position: absolute;
+    left: 50%;
+    right: auto;
+    top: calc(100% + 5px);
+    margin-top: 0;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent white transparent;
+    transform: rotate(180deg);
+  }
+
+  .popup_calculator .count-info:hover,
+  .popup_calculator .count-info-window:hover,
+  .popup_calculator .count-info-fill:hover {
+    z-index: 30;
+  }
+
+  .popup_calculator .count-info:hover .tooltiptext,
+  .popup_calculator .count-info-window:hover .tooltiptext,
+  .popup_calculator .count-info-fill:hover .tooltiptext {
+    visibility: visible;
+  }
+
+  .popup_calculator .count-info-fill {
+    position: absolute;
+    top: -0.52vw;
+    right: 0;
+    width: 2.08vw;
+    height: 2.08vw;
+    z-index: 20;
+    cursor: pointer;
+  }
+
+  .popup_calculator .count-info-fill .tooltiptext {
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 31.25vw;
+    background-color: #FFFFFF;
+    color: #54616C;
+    padding: 1.56vw;
+    box-sizing: border-box;
+    border-radius: 4px;
+    position: absolute;
+    top: -19.86vw;
+    left: -14.5vw;
+    right: auto;
+    z-index: 99999;
+    box-shadow: 0px 0px 15px 0px #0000001F;
+    font-weight: 450;
+    font-size: 14px;
+    line-height: 18px;
+    margin: 0;
+  }
+
+  .popup_calculator .count-info-fill .tooltiptext::after {
+    content: " ";
+    position: absolute;
+    left: 50%;
+    right: auto;
+    top: calc(100% + 5px);
+    margin-top: 0;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent white transparent;
+    transform: rotate(180deg);
   }
 
   @keyframes loadingAnimation {
