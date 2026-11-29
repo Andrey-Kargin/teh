@@ -16855,9 +16855,9 @@
     left: auto;
     z-index: 99999;
     box-shadow: 0px 0px 4.16vw 0px #0000001F;
-    font-weight: 450;
-    font-size: 3.33vw;
-    line-height: 4.44vw;
+    font-weight: 400;
+    font-size: 2.78vw;
+    line-height: 130%;
     margin: 0;
   }
 
@@ -16932,9 +16932,9 @@
     right: auto;
     z-index: 99999;
     box-shadow: 0px 0px 15px 0px #0000001F;
-    font-weight: 450;
-    font-size: 14px;
-    line-height: 18px;
+    font-weight: 400;
+    font-size: 2.78vw;
+    line-height: 130%;
     margin: 0;
   }
 
